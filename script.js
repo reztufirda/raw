@@ -1,5 +1,5 @@
 // Opsional: isi dengan path/URL file MP3 default jika ingin langsung terpasang (contoh: "lagu.mp3").
-const DEFAULT_MP3_URL = "lagu.mp3";
+const DEFAULT_MP3_URL = "jauh sendiri.mp3";
 
 const MESSAGES = [
 "Kadang, hal sederhana bisa terasa begitu istimewa.",

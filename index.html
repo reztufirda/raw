@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff2f5">
+  <title>For You, With Love ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient--pink"></div>
+  <div class="ambient ambient--lavender"></div>
+  <div class="grain"></div>
+  <div class="cinema-backdrop" id="cinemaBackdrop" aria-hidden="true"></div>
+
+  <main class="stage">
+    <section class="letter-card" id="letterCard" aria-live="polite">
+      <div class="cinema-vignette" aria-hidden="true"></div>
+      <div class="topline"><span class="topline__sparkle">✦</span> A LITTLE NOTE <span class="topline__sparkle">✦</span></div>
+
+      <section class="intro" id="intro">
+        <div class="intro__flower" aria-hidden="true">♡</div>
+
+        <h1>For you,<br><em>my favorite</em> person.</h1>
+        <p class="intro__copy">Ada suatu hal yang aku ingin kamu tahu..<br>Semoga kamu mau baca, ya.</p>
+        <button class="main-button" id="openButton" type="button">
+          <span>Open your little msg</span><span class="button-heart">♡</span>
+        </button>
+        <div class="intro__hint">take a little moment for yourself</div>
+      </section>
+
+      <section class="surprise hidden" id="surprise">
+        <div class="garden" id="garden">
+          <div class="cinema-glow" aria-hidden="true"></div>
+          <span class="twinkle twinkle--one">✧</span>
+          <span class="twinkle twinkle--two">✦</span>
+          <span class="twinkle twinkle--three">✧</span>
+          <span class="twinkle twinkle--four">✦</span>
+          <span class="tiny-heart tiny-heart--one">♡</span>
+          <span class="tiny-heart tiny-heart--two">♡</span>
+
+          <!-- SVG vector rose: stem, leaves and layered petals are animated with CSS -->
+          <svg class="rose" id="rose" viewBox="0 0 320 350" role="img" aria-label="Mawar pink sedang tumbuh dan mekar">
+            <defs>
+              <linearGradient id="stemGradient" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#a9c9a4"/><stop offset="1" stop-color="#668f78"/>
+              </linearGradient>
+              <linearGradient id="leafGradient" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#c5dfb8"/><stop offset="1" stop-color="#80ad8d"/>
+              </linearGradient>
+              <linearGradient id="petalOuter" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffd2dc"/><stop offset=".55" stop-color="#f49bb6"/><stop offset="1" stop-color="#dc7799"/>
+              </linearGradient>
+              <linearGradient id="petalInner" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffe0e7"/><stop offset="1" stop-color="#ed91ad"/>
+              </linearGradient>
+              <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="5"/>
+              </filter>
+            </defs>
+            <ellipse class="rose-shadow" cx="160" cy="320" rx="70" ry="9"/>
+            <path class="stem" d="M160 318 C156 278 165 241 159 205 C155 178 161 154 160 132"/>
+            <g class="leaves">
+              <path class="leaf leaf--left" d="M159 263 C119 225 83 239 96 268 C108 293 139 282 159 263Z"/>
+              <path class="leaf-vein" d="M104 258 Q132 260 157 266"/>
+              <path class="leaf leaf--right" d="M160 224 C190 185 229 190 222 220 C216 246 183 245 160 224Z"/>
+              <path class="leaf-vein" d="M215 208 Q188 211 163 226"/>
+              <path class="sepal" d="M160 145 C142 166 130 158 128 145 C143 148 151 139 160 132 C169 139 178 148 193 145 C190 160 177 166 160 145Z"/>
+            </g>
+            <g class="bloom">
+              <g class="outer-petals">
+                <path class="petal petal--1" d="M160 145 C107 147 83 107 105 72 C126 39 160 62 160 145Z"/>
+                <path class="petal petal--2" d="M160 145 C132 91 151 45 190 52 C232 60 220 116 160 145Z"/>
+                <path class="petal petal--3" d="M160 145 C202 93 249 104 247 143 C245 183 194 180 160 145Z"/>
+                <path class="petal petal--4" d="M160 145 C219 146 229 198 193 216 C157 233 141 181 160 145Z"/>
+                <path class="petal petal--5" d="M160 145 C174 204 128 235 96 205 C65 176 105 140 160 145Z"/>
+                <path class="petal petal--6" d="M160 145 C99 184 57 149 75 111 C91 78 133 99 160 145Z"/>
+              </g>
+              <g class="inner-petals">
+                <path class="petal petal--inner1" d="M160 145 C129 119 132 82 157 78 C185 74 194 112 160 145Z"/>
+                <path class="petal petal--inner2" d="M160 145 C166 107 203 101 213 125 C224 151 187 169 160 145Z"/>
+                <path class="petal petal--inner3" d="M160 145 C178 171 153 199 130 183 C108 168 132 140 160 145Z"/>
+                <path class="petal petal--inner4" d="M160 145 C132 158 108 135 122 114 C136 94 158 112 160 145Z"/>
+                <path class="petal petal--center" d="M157 145 C145 129 154 111 168 116 C183 121 177 143 157 145Z"/>
+              </g>
+              <path class="rose-highlight" d="M120 87 Q132 67 148 72"/>
+            </g>
+          </svg>
+          <div class="ground-line"></div>
+        </div>
+
+        <div class="message-area" id="messageArea">
+          <p class="message-kicker">a few words from my heart</p>
+          <div class="message-line" id="messageLine" aria-live="polite"></div>
+          <div class="message-progress" id="messageProgress"></div>
+        </div>
+
+        <div class="ending hidden" id="ending">
+          <div class="ending__ornament">♡ &nbsp; ✧ &nbsp; ♡</div>
+          <p>and that's not even<br>half of what I feel.</p>
+          <span>with all my heart ♡</span>
+        </div>
+
+        <div class="music-status" id="musicStatus"><span class="music-dot"></span> a little melody for you</div>
+        <div class="controls">
+          <button class="soft-button" id="musicButton" type="button">Ⅱ &nbsp; Pause music</button>
+          <button class="soft-button" id="mp3Button" type="button">♪ &nbsp; Ganti MP3</button>
+          <button class="soft-button" id="replayButton" type="button">↻ &nbsp; Replay</button>
+          <input type="file" id="mp3Input" accept="audio/mpeg,audio/mp3,audio/*" hidden>
+        </div>
+      </section>
+
+      <footer class="footer"><span>MADE WITH</span> <span class="footer-heart">♥</span> <span>JUST FOR YOU RAW</span></footer>
+    </section>
+    <p class="outside-note">some feelings are better shown than told ♡</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
